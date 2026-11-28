@@ -1,0 +1,22 @@
+{
+  "name": "ders-videosu",
+  "version": "1.0.0",
+  "description": "Ders malzemelerinden sesli, animasyonlu anlatım videosu (Claude Code ile)",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20.19.0" },
+  "dependencies": {
+    "@remotion/cli": "4.0.538",
+    "@remotion/google-fonts": "4.0.538",
+    "@remotion/media": "4.0.538",
+    "fflate": "0.8.2",
+    "msedge-tts": "2.1.1",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "remotion": "4.0.538"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.7",
+    "typescript": "5.9.3"
+  }
+}

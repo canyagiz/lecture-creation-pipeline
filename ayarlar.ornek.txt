@@ -1,0 +1,22 @@
+# AYARLAR
+# Kendi ayarlarınız "ayarlar.txt" dosyasındadır (ilk kurulumda bu dosyadan kopyalanır).
+# "#" ile başlayan satırlar açıklamadır. Yalnız "=" işaretinin sağını değiştirin.
+
+# Hangi ses?  microsoft  (ücretsiz, anahtar gerekmez)   ya da   elevenlabs  (ücretli, kendi sesiniz)
+ses = microsoft
+
+# Anlatım dili (ElevenLabs için): tr, en, ...
+dil = tr
+
+# --- Microsoft sesi ---
+# Türkçe: tr-TR-EmelNeural (kadın), tr-TR-AhmetNeural (erkek)
+# İngilizce: en-US-AriaNeural (kadın), en-US-GuyNeural (erkek)
+microsoft_sesi = tr-TR-EmelNeural
+# Konuşma hızı: +0% normal, -10% daha yavaş, +10% daha hızlı
+microsoft_hizi = +0%
+
+# --- ElevenLabs sesi (yalnız ses = elevenlabs ise) ---
+# Bu anahtar şifre gibidir: kimseye göndermeyin, sohbete yapıştırmayın.
+elevenlabs_api_anahtari =
+elevenlabs_ses_kimligi =
+elevenlabs_model = eleven_v4

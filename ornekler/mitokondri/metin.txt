@@ -1,0 +1,134 @@
+# Örnek anlatım metni. Sahne satırı: == kimlik | Başlık
+# Her satır bir altyazı cümlesi. {ekranda|microsoft okunuşu|elevenlabs okunuşu}
+
+== intro | Dört ad, tek düzenek
+{Mitochondria|Mitokondri|Mitokondri} ve {chloroplast|kloroplast|kloroplast} konusunda {Calvin cycle|kelvin saykıl}, {ETC|e te ce|e te ce}, {NAD+|nad artı|nad artı} ve {H+|ha artı|ha artı} gibi adlar birbirine karışıyor.
+Bu adların her biri aslında tek bir sorunun cevabı.
+İki organel de aynı düzeneği üç adımda çalıştırıyor.
+Birinci adımda bir molekülden {electron|elektron|elektron} alınır.
+İkinci adımda {electron'un|elektronun|elektronun} enerjisi, bir {membrane'in|membranın|membranın} iki yanında {H+|ha artı|ha artı} farkına çevrilir.
+Üçüncü adımda bu fark harcanarak {ATP|a te pe|a te pe} yapılır.
+
+== atp | Hedef: ATP
+Hücredeki işlerin çoğu enerji ister, örneğin kasın kasılması veya bir maddenin {membrane'den|membrandan|membrandan} taşınması.
+Bu enerjiyi {ATP|a te pe|a te pe} adlı molekül verir.
+{ATP'nin|a te penin|a te penin} ucundaki {phosphate|fosfat|fosfat} grubu koptuğunda enerji açığa çıkar ve geriye {ADP|a de pe|a de pe} ile bir {phosphate|fosfat|fosfat} kalır.
+Hücre {ATP'yi|a te peyi|a te peyi} sürekli harcadığı için {ADP'ye|a de peye|a de peye} yeniden {phosphate|fosfat|fosfat} takmak zorundadır.
+Bu takma işi de enerji ister.
+Öyleyse asıl soru şu: Bu enerji nereden geliyor?
+
+== electron | Enerji electron'larda: NAD+ ve NADH
+{Glucose'un|Glukozun|Glukozun} bağlarındaki {electron'lar|elektronlar|elektronlar} yüksek enerjilidir.
+Hücre {glucose'u|glukozu|glukozu} parçalarken bu {electron'ları|elektronları|elektronları} söker.
+Bir molekülün {electron|elektron|elektron} kaybetmesine {oxidation|oksidasyon}, {electron|elektron|elektron} kazanmasına {reduction|redüksiyon} denir.
+İkisi hep birlikte olur, bu yüzden tepkimenin adı {redox|redoks} tepkimesidir.
+Sökülen {electron'ları|elektronları|elektronları} alıp taşıyacak bir molekül gerekir.
+Bu molekül {NAD+'dır|nad artıdır|nad artıdır}.
+İki {electron|elektron|elektron} ve bir {H+|ha artı|ha artı} alır ve {NADH|nad ha|nad ha} olur.
+{NADH|nad ha|nad ha}, {electron|elektron|elektron} almış hâldeki taşıyıcıdır.
+{Electron'ları|Elektronları|Elektronları} bırakınca yeniden {NAD+|nad artı|nad artı} olur ve tekrar kullanılır.
+{FAD|fad|fad} de aynı işi yapar ve {FADH2|fad ha iki|fad ha iki} olur.
+
+== proton | H+ nedir, fark neden enerjidir
+{H+|ha artı|ha artı}, {electron'unu|elektronunu|elektronunu} kaybetmiş bir {hydrogen|hidrojen|hidrojen} atomudur, yani tek bir {proton}.
+Burada iki şey sık karıştırılır.
+{NADH'nin|nad hanın|nad hanın} taşıdığı asıl şey {electron'dur|elektrondur|elektrondur}.
+{Membrane'den|Membrandan|Membrandan} pompalanan şey ise {H+'dır|ha artıdır|ha artıdır}.
+Şimdi {membrane'in|membranın|membranın} bir yanında çok, öbür yanında az {H+|ha artı|ha artı} olduğunu varsayalım.
+{H+|ha artı|ha artı} yüklü olduğu için lipid tabakadan geçemez.
+Böylece iki yan arasında hem yoğunluk farkı hem yük farkı oluşur.
+Bu fark depolanmış enerjidir ve adı {proton-motive force|proton motiv fors}.
+İki soru kalıyor: Bu farkı kim kuruyor ve kim harcıyor?
+
+== etc | Farkı kuran: ETC
+Farkı kuran düzenek, iç {membrane'e|membrana|membrana} yerleşmiş bir dizi proteindir.
+{NADH|nad ha|nad ha} {electron'larını|elektronlarını|elektronlarını} ilk proteine bırakır.
+{Electron|Elektron|Elektron} bir proteinden sonrakine geçer ve her geçişte enerjisi azalır.
+Proteinler açığa çıkan bu enerjiyle {H+'yı|ha artıyı|ha artıyı} {membrane'in|membranın|membranın} öbür yanına pompalar.
+Bu diziye {electron transport chain|elektron transport çeyn}, kısaca {ETC|e te ce|e te ce} denir.
+Zincirin sonunda {electron'u|elektronu|elektronu} alacak bir molekül gerekir.
+Son alıcı {oxygen'dir|oksijendir|oksijendir}.
+{Oxygen|Oksijen|Oksijen}, {electron'ları|elektronları|elektronları} ve {H+'yı|ha artıyı|ha artıyı} alıp suya dönüşür.
+{ETC|e te ce|e te ce} tek başına {ATP|a te pe|a te pe} yapmaz.
+Yalnızca {H+|ha artı|ha artı} farkını kurar.
+
+== synthase | Farkı harcayan: ATP synthase
+Biriken {H+|ha artı|ha artı} geri dönmek için yalnızca bir proteinden geçebilir.
+Bu proteinin adı {ATP synthase|a te pe sinteys}.
+{H+|ha artı|ha artı} geçerken proteinin bir bölümü döner ve bu dönüş {ADP'ye|a de peye|a de peye} {phosphate|fosfat|fosfat} takar.
+{H+|ha artı|ha artı} akışıyla {ATP|a te pe|a te pe} yapılmasına {chemiosmosis|kemiosmozis} denir.
+{ETC|e te ce|e te ce} ile {chemiosmosis'in|kemiosmozisin} toplamının adı ise {oxidative phosphorylation|oksidatif fosforilasyon}.
+Hücrenin {ATP'sinin|a te pesinin|a te pesinin} çoğu buradan gelir.
+
+== mito | Mitochondria: bütün yol
+Şimdi {mitochondria|mitokondri|mitokondri} yolunu sırayla izleyelim.
+{Glucose|Glukoz|Glukoz} önce {cytosol'de|sitozolde|sitozolde} ikiye bölünür.
+Bu aşamanın adı {glycolysis|glaykolisis} ve sonunda iki {pyruvate|payruveyt}, iki {NADH|nad ha|nad ha} ve net iki {ATP|a te pe|a te pe} çıkar.
+{Pyruvate|Payruveyt}, {mitochondria'nın|mitokondrinin|mitokondrinin} iç bölgesi olan {matrix'e|matrikse|matrikse} girer ve {acetyl CoA'ya|asetil ko eye} dönüşür.
+Bu sırada {CO2|ce o iki|ce o iki} ve {NADH|nad ha|nad ha} çıkar.
+{Acetyl CoA|Asetil ko ey}, {citric acid cycle'a|sitrik esit saykıla} girer.
+Kalan {carbon'lar|karbonlar|karbonlar} {CO2|ce o iki|ce o iki} olarak ayrılır ve {NADH|nad ha|nad ha}, {FADH2|fad ha iki|fad ha iki} ile iki {ATP|a te pe|a te pe} oluşur.
+Bu aşamaların asıl kazancı {ATP|a te pe|a te pe} değil, {electron|elektron|elektron} almış taşıyıcılardır.
+Taşıyıcılar {electron'larını|elektronlarını|elektronlarını} iç {membrane'deki|membrandaki|membrandaki} {ETC'ye|e te ceye|e te ceye} verir.
+{H+|ha artı|ha artı}, iki {membrane|membran|membran} arasındaki boşluğa, yani {intermembrane space'e|intermembreyn speyse} pompalanır ve {ATP synthase'den|a te pe sinteysten} {matrix'e|matrikse|matrikse} döner.
+Bir {glucose'dan|glukozdan|glukozdan} toplam yaklaşık {32|otuz iki} {ATP|a te pe|a te pe} çıkar.
+{Glycolysis|Glaykolisis} ve {citric acid cycle'daki|sitrik esit saykıldaki} dört {ATP|a te pe|a te pe}, {phosphate'ın|fosfatın|fosfatın} doğrudan {ADP'ye|a de peye|a de peye} aktarılmasıyla oluşur ve buna {substrate-level phosphorylation|substreyt levıl fosforilasyon} denir.
+Geri kalanı {oxidative phosphorylation'dan|oksidatif fosforilasyondan} gelir.
+
+== ferment | Oxygen yoksa: fermentation
+{Oxygen|Oksijen|Oksijen} yoksa zincirin sonunda {electron'u|elektronu|elektronu} alan molekül kalmaz ve {ETC|e te ce|e te ce} durur.
+{NADH|nad ha|nad ha} {electron'larını|elektronlarını|elektronlarını} bırakamaz, bu yüzden {NAD+|nad artı|nad artı} tükenir.
+{Glycolysis|Glaykolisis}, {NAD+|nad artı|nad artı} olmadan çalışamaz.
+Hücre bunu çözmek için {NADH'nin|nad hanın|nad hanın} {electron'larını|elektronlarını|elektronlarını} {pyruvate'a|payruveyte} verir.
+İnsan kasında {lactate|lekteyt}, mayada {ethanol|etanol|etanol} ve {CO2|ce o iki|ce o iki} oluşur.
+Bu sürecin adı {fermentation|fermentasyon}.
+{Fermentation'ın|Fermentasyonun} kendisi {ATP|a te pe|a te pe} üretmez.
+Yalnızca {NAD+'yı|nad artıyı|nad artıyı} geri kazandırır ve {glycolysis'in|glaykolisisin} net iki {ATP'si|a te pesi|a te pesi} sürer.
+
+== chloro | Chloroplast: aynı düzenek
+{Chloroplast'ta|Kloroplastta|Kloroplastta} da aynı üç adım çalışır, ama {electron|elektron|elektron} {glucose'dan|glukozdan|glukozdan} değil sudan gelir.
+{Thylakoid|Taylakoyd} adlı {membrane|membran|membran} keselerindeki {chlorophyll|klorofil|klorofil} ışığı emer ve enerjiyi {reaction center'a|riyekşın sentıra} aktarır.
+Orada {electron|elektron|elektron} yüksek enerjiye çıkar ve zincire girer.
+Eksilen {electron|elektron|elektron}, suyun parçalanmasıyla yerine konur.
+{Oxygen|Oksijen|Oksijen} bu parçalanmadan çıkar.
+{Electron|Elektron|Elektron} zincirden geçerken {H+|ha artı|ha artı}, {thylakoid'in|taylakoydin} iç boşluğuna pompalanır.
+{H+|ha artı|ha artı}, {ATP synthase'den|a te pe sinteysten} {stroma'ya|stromaya|stromaya} döner ve {ATP|a te pe|a te pe} oluşur.
+Zincirin sonunda {electron'u|elektronu|elektronu} {oxygen|oksijen|oksijen} değil, {NADP+|nad pe artı|nad pe artı} alır ve {NADPH|nad pe ha|nad pe ha} oluşur.
+Bu bölümün adı {light reactions|layt riyekşıns}.
+Çıkan ürünler {ATP|a te pe|a te pe} ve {NADPH'dir|nad pe hadır|nad pe hadır}, {oxygen|oksijen|oksijen} ise yan üründür.
+
+== calvin | Calvin cycle: şeker burada yapılır
+{Light reactions|Layt riyekşıns} sırasında şeker yapılmadı.
+Şeker, {stroma'da|stromada|stromada} çalışan bir döngüde yapılır ve bu döngünün işi {CO2'nin|ce o ikinin|ce o ikinin} {carbon'unu|karbonunu|karbonunu} şekere çevirmektir.
+Adı {Calvin cycle|kelvin saykıl}.
+İlk adımda {Rubisco|Rubisko} {enzyme'i|enzimi|enzimi}, {CO2'yi|ce o ikiyi|ce o ikiyi} beş {carbon'lu|karbonlu|karbonlu} {RuBP'ye|ru be peye|ru be peye} bağlar.
+Buna {carbon fixation|karbon fiksasyon} denir ve {3-phosphoglycerate|üç fosfogliserat|üç phosphoglycerate} oluşur.
+İkinci adımda {ATP|a te pe|a te pe} enerji, {NADPH|nad pe ha|nad pe ha} da {electron|elektron|elektron} verir ve üç {carbon'lu|karbonlu|karbonlu} {G3P|ge üç pe|ge üç pe} şekeri oluşur.
+Üçüncü adımda {G3P'nin|ge üç penin|ge üç penin} bir kısmı şeker yapımına ayrılır, kalanı {ATP|a te pe|a te pe} harcanarak yeniden {RuBP|ru be pe|ru be pe} olur.
+Harcanan {ADP|a de pe|a de pe} ve {NADP+|nad pe artı|nad pe artı} {thylakoid'e|taylakoyde} döner ve {light reactions'ta|layt riyekşınsta} yeniden kullanılır.
+
+== compare | İki organel yan yana
+Şimdi iki organeli aynı sorularla karşılaştıralım.
+{Electron|Elektron|Elektron} nereden geliyor?
+{Mitochondria'da|Mitokondride|Mitokondride} besinden, {chloroplast'ta|kloroplastta|kloroplastta} sudan.
+Taşıyıcı hangisi?
+{Mitochondria'da|Mitokondride|Mitokondride} {NADH|nad ha|nad ha} ve {FADH2|fad ha iki|fad ha iki}, {chloroplast'ta|kloroplastta|kloroplastta} {NADPH|nad pe ha|nad pe ha}.
+{Electron'u|Elektronu|Elektronu} en son kim alıyor?
+{Mitochondria'da|Mitokondride|Mitokondride} {oxygen|oksijen|oksijen}, {chloroplast'ta|kloroplastta|kloroplastta} {NADP+|nad pe artı|nad pe artı}.
+{H+|ha artı|ha artı} nereye pompalanıyor?
+{Mitochondria'da|Mitokondride|Mitokondride} {intermembrane space'e|intermembreyn speyse}, {chloroplast'ta|kloroplastta|kloroplastta} {thylakoid'in|taylakoydin} iç boşluğuna.
+{ATP|a te pe|a te pe} nerede oluşuyor?
+{Mitochondria'da|Mitokondride|Mitokondride} {matrix'te|matrikste|matrikste}, {chloroplast'ta|kloroplastta|kloroplastta} {stroma'da|stromada|stromada}.
+Bu {ATP|a te pe|a te pe} nerede harcanıyor?
+{Mitochondria'da|Mitokondride|Mitokondride} hücrenin işlerinde, {chloroplast'ta|kloroplastta|kloroplastta} {Calvin cycle'da|kelvin saykılda}.
+
+== outro | Özet
+İki organel birbirinin ürünlerini kullanır.
+{Chloroplast|Kloroplast|Kloroplast} {CO2|ce o iki|ce o iki} ve su alıp şeker ve {oxygen|oksijen|oksijen} verir.
+{Mitochondria|Mitokondri|Mitokondri} şeker ve {oxygen|oksijen|oksijen} alıp {CO2|ce o iki|ce o iki} ve su verir.
+Bitki hücresinde ikisi de bulunur.
+Baştaki adların görevi şöyle.
+{NAD+|nad artı|nad artı}, {electron|elektron|elektron} taşır.
+{ETC|e te ce|e te ce}, {electron'un|elektronun|elektronun} enerjisini {H+|ha artı|ha artı} farkına çevirir.
+{H+|ha artı|ha artı} farkı {ATP synthase'i|a te pe sinteysi} döndürür ve {ATP|a te pe|a te pe} yapılır.
+{Calvin cycle|Kelvin saykıl} ise {ATP|a te pe|a te pe} ve {NADPH'yi|nad pe hayı|nad pe hayı} harcayıp {CO2'den|ce o ikiden|ce o ikiden} şeker yapar.

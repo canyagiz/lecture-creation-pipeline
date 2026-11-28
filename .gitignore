@@ -1,0 +1,14 @@
+node_modules/
+.build/
+ayarlar.txt
+.env
+.DS_Store
+
+# Hocanın dosyaları ve ürettikleri asla yüklenmez
+ders-malzemeleri/*
+!ders-malzemeleri/BURAYA-DOSYALARI-AT.txt
+projeler/*
+!projeler/.gitkeep
+videolar/*
+!videolar/.gitkeep
+ornekler/*/uretim/
